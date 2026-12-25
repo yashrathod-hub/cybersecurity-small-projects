@@ -1,6 +1,8 @@
 # Cybersecurity small projects
 
-Small Python tools for cyber security and digital forensics, based on topics from my MSc at De Montfort University. Each one has its own folder with a README, sample data where it helps, and tests.
+Small Python tools for cyber security and digital forensics. Each one has its own folder with a README, sample data where it helps, and tests.
+
+I set up this GitHub in December 2026. The projects are based on topics from my MSc coursework at De Montfort University: malware analysis and penetration testing (March 2026), digital forensics (May 2026), and cryptography and network analysis (October 2026).
 
 | Folder | What it does |
 | --- | --- |
