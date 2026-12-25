@@ -1,0 +1,17 @@
+Dec 01 08:55:10 server sshd[812]: Accepted publickey for maya from 192.0.2.20 port 51000 ssh2
+Dec 01 09:00:01 server sshd[812]: Failed password for root from 203.0.113.7 port 50112 ssh2
+Dec 01 09:00:07 server sshd[812]: Failed password for root from 203.0.113.7 port 50113 ssh2
+Dec 01 09:00:13 server sshd[812]: Failed password for invalid user admin from 203.0.113.7 port 50114 ssh2
+Dec 01 09:00:19 server sshd[812]: Failed password for invalid user test from 203.0.113.7 port 50115 ssh2
+Dec 01 09:00:25 server sshd[812]: Failed password for backup from 203.0.113.7 port 50116 ssh2
+Dec 01 09:00:31 server sshd[812]: Failed password for backup from 203.0.113.7 port 50117 ssh2
+Dec 01 09:00:37 server sshd[812]: Failed password for backup from 203.0.113.7 port 50118 ssh2
+Dec 01 09:01:05 server sshd[812]: Accepted password for backup from 203.0.113.7 port 50130 ssh2
+Dec 01 09:30:00 server sshd[812]: Failed password for maya from 192.0.2.20 port 51044 ssh2
+Dec 01 09:30:09 server sshd[812]: Accepted password for maya from 192.0.2.20 port 51044 ssh2
+Dec 01 09:30:10 server sshd[812]: pam_unix(sshd:session): session opened for user maya
+Dec 01 10:15:00 server sshd[812]: Failed password for root from 198.51.100.9 port 40000 ssh2
+Dec 01 11:15:00 server sshd[812]: Failed password for root from 198.51.100.9 port 40001 ssh2
+Dec 01 12:15:00 server sshd[812]: Failed password for root from 198.51.100.9 port 40002 ssh2
+Dec 01 13:15:00 server sshd[812]: Failed password for root from 198.51.100.9 port 40003 ssh2
+Dec 01 14:15:00 server sshd[812]: Failed password for root from 198.51.100.9 port 40004 ssh2
